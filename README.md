@@ -1,7 +1,7 @@
 # PureCanvas Homebrew Tap
 
 ```bash
-brew install sunshineabcd/tap/purecanvas
+brew trust --formula sunshineabcd/tap/purecanvas && brew install sunshineabcd/tap/purecanvas
 ```
 
 - `purecanvas` — PureCanvas 独立 CLI（采集 / 套壳 / 多语言成图 / 商店规格校验 / App Preview 视频）
